@@ -1,0 +1,26 @@
+# Environment & database credentials (use config.example.php as template)
+config.php
+.env
+.env.*
+
+# Runtime JSON cache & huge/generated PDF artifacts (keep Apache .htaccess rules)
+cache/cee/
+cache/*.json
+uploads/cee-results/
+uploads/pdfs/
+uploads/videos/
+
+# User-submitted PII & obsolete uploaded files
+uploads/student_*
+uploads/avatar_*
+uploads/banner_*
+
+# Production SQL dump with account hashes / local scratch & OS files
+sajilo_db (1).sql
+Screenshot*.png
+TODO.md
+*.log
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
